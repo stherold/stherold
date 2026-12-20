@@ -33,9 +33,9 @@ I'm Stefan, an iOS developer who loves building tools that save other developers
 
 ## GitHub Stats
 
-![Stefan's GitHub stats](https://github-readme-stats.vercel.app/api?username=stherold&show_icons=true&hide_border=true)
+![Stefan's GitHub stats](https://github-readme-stats.vercel.app/api?username=Blackjacx&show_icons=true&hide_border=true)
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=stherold&layout=compact&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Blackjacx&layout=compact&hide_border=true)
 
 [x]: https://x.com/Blackjacxxx
 [linkedin]: https://www.linkedin.com/in/stherold/
