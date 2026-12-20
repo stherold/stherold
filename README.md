@@ -20,8 +20,8 @@ I'm Stefan, an iOS developer who loves building tools that save other developers
 
 ## Connect With Me
 
-[<img alt="X" width="22" src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/x.svg" />][x]&nbsp;
-[<img alt="LinkedIn" width="22" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+[<img alt="X" width="22" src="https://cdn.simpleicons.org/x/888888" />][x]&nbsp;
+[<img alt="LinkedIn" width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" />][linkedin]
 
 ## Languages and Tools
 
