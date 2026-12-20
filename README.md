@@ -1,52 +1,58 @@
-[![Twitter Follow](https://img.shields.io/badge/follow-%40blackjacx-1DA1F2?logo=twitter&style=for-the-badge)](https://twitter.com/intent/follow?original_referer=https%3A%2F%2Fgithub.com%stherold&screen_name=Blackjacxxx)
+[![Follow on X](https://img.shields.io/badge/follow-%40Blackjacxxx-000000?logo=x&style=for-the-badge)][x]
 
 # Hi there 👋
 
-I'm Stefan and I just discovered this nice trick to show a a full markdown readme on top of my profile page. If you want to have the same checkout [this](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme).
+I'm Stefan, an iOS developer who loves building tools that save other developers time. Some of my open-source work:
 
-## This is Me
+- 📺 [WWDC](https://github.com/Blackjacx/WWDC) – the gist of every WWDC session, curated with many contributors, so you don't have to watch them all
+- 🛠️ [Assist](https://github.com/Blackjacx/Assist) – App Store Connect API access via a CLI written in Swift
+- 🌍 [Columbus](https://github.com/Blackjacx/Columbus) – a feature-rich country picker for iOS, tvOS and watchOS
 
-**iOS Developer a.d. 2009 • iOS / OSX Enthusiast • WWDC19 • Passionate Mountainbiker**
+## This Is Me
 
-- 🔭 I’m the first mobile developer of [ioki](https://ioki.com) - the best company I've worked for so far. We develop, run and maintain a very powerful [Demand-Responsive-Transport](https://en.wikipedia.org/wiki/Demand-responsive_transport) system.
-- 🌱 I’m currently learning different things, like SwiftUI, all the niceties of the newest iOS and Xcode, always improve myself in Shell scripting since this was there before the dinosaurs 🦖 and will be there when aliens make friendships with humans 🔮.
-- 👯 I’m looking to collaborate on different kinds of open source software
-- 🤔 I’m looking for help with my own [projects](https://www.stherold.com/documentation/me/projects)
-- 💬 Ask me about just anything on [X](https://x.com/Blackjacxxx)
+**iOS developer since 2009 • iOS / macOS enthusiast • Passionate mountain biker**
 
-## Connect with me:
+- 🔭 I'm the first mobile developer at [ioki](https://ioki.com). We develop, run and maintain a very powerful [demand-responsive transport (DRT)](https://en.wikipedia.org/wiki/Demand-responsive_transport) platform.
+- 🌱 I'm always learning: SwiftUI, the niceties of the latest iOS and Xcode, and shell scripting – it was here before the dinosaurs 🦖 and will still be here when aliens make friends with humans 🔮.
+- 👯 I'm looking to collaborate on all kinds of open-source software.
+- 🤔 I'm looking for help with my own [projects](https://www.stherold.com/documentation/me/projects).
+- 💬 Ask me about anything on [X][x].
 
-[<img align="left" alt="Blackjacx | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][x]
-[<img align="left" alt="Blackjacx | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+## Connect With Me
 
-<br />
+[<img alt="X" width="22" src="https://cdn.simpleicons.org/x/888888" />][x]&nbsp;
+[<img alt="LinkedIn" width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" />][linkedin]
 
-## Languages and Tools:
+## Languages and Tools
 
-[<img align="left" alt="Swift" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/swift/swift.png" />][website]
-[<img align="left" alt="Xcode" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/xcode/xcode.png" />][website]
-[<img align="left" alt="Bash" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/bash/bash.png" />][website]
-[<img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />][website]
-[<img align="left" alt="GraphQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/graphql/graphql.png" />][website]
-[<img align="left" alt="JavaScript" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />][website]
-[<img align="left" alt="Node.js" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" />][website]
-[<img align="left" alt="SQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sql/sql.png" />][website]
-[<img align="left" alt="MySQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png" />][website]
-[<img align="left" alt="Git" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" />][website]
-[<img align="left" alt="GitHub" width="26px" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" />][website]
-[<img align="left" alt="Terminal" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" />][website]
+<p>
+<img alt="Swift" title="Swift" width="26" src="https://raw.githubusercontent.com/github/explore/main/topics/swift/swift.png" />&nbsp;&nbsp;
+<img alt="SwiftUI" title="SwiftUI" width="26" src="assets/swiftui.png" />&nbsp;&nbsp;
+<img alt="Xcode" title="Xcode" width="26" src="https://raw.githubusercontent.com/github/explore/main/topics/xcode/xcode.png" />&nbsp;&nbsp;
+<img alt="Zsh" title="Zsh" width="26" src="https://cdn.simpleicons.org/zsh/F15A24" />&nbsp;&nbsp;
+<img alt="Git" title="Git" width="26" src="https://raw.githubusercontent.com/github/explore/main/topics/git/git.png" />&nbsp;&nbsp;
+<img alt="fastlane" title="fastlane" width="26" src="https://cdn.simpleicons.org/fastlane" />&nbsp;&nbsp;
+<img alt="Homebrew" title="Homebrew" width="26" src="https://cdn.simpleicons.org/homebrew" />&nbsp;&nbsp;
+<img alt="GitHub Actions" title="GitHub Actions" width="26" src="https://cdn.simpleicons.org/githubactions" />&nbsp;&nbsp;
+<img alt="GitLab" title="GitLab" width="26" src="https://cdn.simpleicons.org/gitlab" />&nbsp;&nbsp;
+<img alt="Neovim" title="Neovim" width="26" src="https://cdn.simpleicons.org/neovim" />&nbsp;&nbsp;
+<img alt="tmux" title="tmux" width="26" src="https://cdn.simpleicons.org/tmux" />&nbsp;&nbsp;
+<img alt="Tuist" title="Tuist" width="26" src="assets/tuist.svg" />&nbsp;&nbsp;
+<img alt="Claude Code" title="Claude Code" width="26" src="https://cdn.simpleicons.org/claude" />&nbsp;&nbsp;
+<img alt="Ollama" title="Ollama" width="26" src="https://cdn.simpleicons.org/ollama/888888" />
+</p>
 
-<br />
+## GitHub Stats
 
-## Github Stats
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Blackjacx&show_icons=true&hide_border=true&theme=github_dark" />
+  <img alt="Stefan's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Blackjacx&show_icons=true&hide_border=true" />
+</picture>
 
-[![Stefans's GitHub Stats](https://github-readme-stats.vercel.app/api?username=stherold&show_icons=true&hide_border=true)](https://github.com/stherold)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Blackjacx&layout=compact&hide_border=true&theme=github_dark" />
+  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Blackjacx&layout=compact&hide_border=true" />
+</picture>
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=stherold&layout=compact&show_icons=true&hide_border=true)](https://github.com/stherold)
-
-
-
-
-[website]: https://github.com/stherold
-[x]: https://x.com/blackjacxxx
+[x]: https://x.com/Blackjacxxx
 [linkedin]: https://www.linkedin.com/in/stherold/
