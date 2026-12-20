@@ -25,11 +25,7 @@ I'm Stefan, an iOS developer who loves building tools that save other developers
 
 ## Languages and Tools
 
-<img alt="Swift" title="Swift" width="26" src="https://raw.githubusercontent.com/github/explore/main/topics/swift/swift.png" />
-<img alt="SwiftUI" title="SwiftUI" width="26" src="https://raw.githubusercontent.com/github/explore/main/topics/swiftui/swiftui.png" />
-<img alt="Xcode" title="Xcode" width="26" src="https://raw.githubusercontent.com/github/explore/main/topics/xcode/xcode.png" />
-<img alt="Zsh" title="Zsh" width="26" src="https://cdn.simpleicons.org/zsh/F15A24" />
-<img alt="Git" title="Git" width="26" src="https://raw.githubusercontent.com/github/explore/main/topics/git/git.png" />
+<p><img alt="Swift" title="Swift" width="26" src="https://raw.githubusercontent.com/github/explore/main/topics/swift/swift.png" />&nbsp;<img alt="SwiftUI" title="SwiftUI" width="26" src="https://raw.githubusercontent.com/github/explore/main/topics/swiftui/swiftui.png" />&nbsp;<img alt="Xcode" title="Xcode" width="26" src="https://raw.githubusercontent.com/github/explore/main/topics/xcode/xcode.png" />&nbsp;<img alt="Zsh" title="Zsh" width="26" src="https://cdn.simpleicons.org/zsh/F15A24" />&nbsp;<img alt="Git" title="Git" width="26" src="https://raw.githubusercontent.com/github/explore/main/topics/git/git.png" /></p>
 
 ## GitHub Stats
 
