@@ -36,6 +36,7 @@ I'm Stefan, an iOS developer who loves building tools that save other developers
 <img alt="GitHub Actions" title="GitHub Actions" width="26" src="https://cdn.simpleicons.org/githubactions" />&nbsp;&nbsp;
 <img alt="GitLab" title="GitLab" width="26" src="https://cdn.simpleicons.org/gitlab" />&nbsp;&nbsp;
 <img alt="Neovim" title="Neovim" width="26" src="https://cdn.simpleicons.org/neovim" />&nbsp;&nbsp;
+<img alt="tmux" title="tmux" width="26" src="https://cdn.simpleicons.org/tmux" />&nbsp;&nbsp;
 <img alt="Tuist" title="Tuist" width="26" src="assets/tuist.svg" />&nbsp;&nbsp;
 <img alt="Claude Code" title="Claude Code" width="26" src="https://cdn.simpleicons.org/claude" />&nbsp;&nbsp;
 <img alt="Ollama" title="Ollama" width="26" src="https://cdn.simpleicons.org/ollama/888888" />
