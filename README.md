@@ -1,52 +1,44 @@
-[![Twitter Follow](https://img.shields.io/badge/follow-%40blackjacx-1DA1F2?logo=twitter&style=for-the-badge)](https://twitter.com/intent/follow?original_referer=https%3A%2F%2Fgithub.com%stherold&screen_name=Blackjacxxx)
+[![Follow on X](https://img.shields.io/badge/follow-%40Blackjacxxx-000000?logo=x&style=for-the-badge)][x]
 
 # Hi there 👋
 
-I'm Stefan and I just discovered this nice trick to show a a full markdown readme on top of my profile page. If you want to have the same checkout [this](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme).
+I'm Stefan. GitHub lets you show a Markdown README on top of your profile page – if you want one too, check out [GitHub's guide on profile READMEs](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme).
 
-## This is Me
+## This Is Me
 
-**iOS Developer a.d. 2009 • iOS / OSX Enthusiast • WWDC19 • Passionate Mountainbiker**
+**iOS developer since 2009 • iOS / macOS enthusiast • WWDC19 attendee • Passionate mountain biker**
 
-- 🔭 I’m the first mobile developer of [ioki](https://ioki.com) - the best company I've worked for so far. We develop, run and maintain a very powerful [Demand-Responsive-Transport](https://en.wikipedia.org/wiki/Demand-responsive_transport) system.
-- 🌱 I’m currently learning different things, like SwiftUI, all the niceties of the newest iOS and Xcode, always improve myself in Shell scripting since this was there before the dinosaurs 🦖 and will be there when aliens make friendships with humans 🔮.
-- 👯 I’m looking to collaborate on different kinds of open source software
-- 🤔 I’m looking for help with my own [projects](https://www.stherold.com/documentation/me/projects)
-- 💬 Ask me about just anything on [X](https://x.com/Blackjacxxx)
+- 🔭 I'm the first mobile developer at [ioki](https://ioki.com) – the best company I've worked for so far. We develop, run and maintain a very powerful [demand-responsive transport (DRT)](https://en.wikipedia.org/wiki/Demand-responsive_transport) platform.
+- 🌱 I'm always learning: SwiftUI, the niceties of the latest iOS and Xcode, and shell scripting – it was here before the dinosaurs 🦖 and will still be here when aliens make friends with humans 🔮.
+- 👯 I'm looking to collaborate on all kinds of open-source software.
+- 🤔 I'm looking for help with my own [projects](https://www.stherold.com/documentation/me/projects).
+- 💬 Ask me about anything on [X][x].
 
-## Connect with me:
+## Connect With Me
 
-[<img align="left" alt="Blackjacx | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][x]
-[<img align="left" alt="Blackjacx | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+[<img alt="X" width="22" src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/x.svg" />][x]&nbsp;
+[<img alt="LinkedIn" width="22" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
 
-<br />
+## Languages and Tools
 
-## Languages and Tools:
+<img alt="Swift" title="Swift" width="26" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/swift/swift.png" />
+<img alt="Xcode" title="Xcode" width="26" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/xcode/xcode.png" />
+<img alt="Bash" title="Bash" width="26" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/bash/bash.png" />
+<img alt="Visual Studio Code" title="Visual Studio Code" width="26" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
+<img alt="GraphQL" title="GraphQL" width="26" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/graphql/graphql.png" />
+<img alt="JavaScript" title="JavaScript" width="26" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />
+<img alt="Node.js" title="Node.js" width="26" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" />
+<img alt="SQL" title="SQL" width="26" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sql/sql.png" />
+<img alt="MySQL" title="MySQL" width="26" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png" />
+<img alt="Git" title="Git" width="26" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" />
+<img alt="GitHub" title="GitHub" width="26" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" />
+<img alt="Terminal" title="Terminal" width="26" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" />
 
-[<img align="left" alt="Swift" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/swift/swift.png" />][website]
-[<img align="left" alt="Xcode" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/xcode/xcode.png" />][website]
-[<img align="left" alt="Bash" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/bash/bash.png" />][website]
-[<img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />][website]
-[<img align="left" alt="GraphQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/graphql/graphql.png" />][website]
-[<img align="left" alt="JavaScript" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />][website]
-[<img align="left" alt="Node.js" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" />][website]
-[<img align="left" alt="SQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sql/sql.png" />][website]
-[<img align="left" alt="MySQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png" />][website]
-[<img align="left" alt="Git" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" />][website]
-[<img align="left" alt="GitHub" width="26px" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" />][website]
-[<img align="left" alt="Terminal" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" />][website]
+## GitHub Stats
 
-<br />
+![Stefan's GitHub stats](https://github-readme-stats.vercel.app/api?username=stherold&show_icons=true&hide_border=true)
 
-## Github Stats
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=stherold&layout=compact&hide_border=true)
 
-[![Stefans's GitHub Stats](https://github-readme-stats.vercel.app/api?username=stherold&show_icons=true&hide_border=true)](https://github.com/stherold)
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=stherold&layout=compact&show_icons=true&hide_border=true)](https://github.com/stherold)
-
-
-
-
-[website]: https://github.com/stherold
-[x]: https://x.com/blackjacxxx
+[x]: https://x.com/Blackjacxxx
 [linkedin]: https://www.linkedin.com/in/stherold/
