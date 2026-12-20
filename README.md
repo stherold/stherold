@@ -25,7 +25,18 @@ I'm Stefan, an iOS developer who loves building tools that save other developers
 
 ## Languages and Tools
 
-<p><img alt="Swift" title="Swift" width="26" src="https://raw.githubusercontent.com/github/explore/main/topics/swift/swift.png" />&nbsp;&nbsp;&nbsp;<img alt="SwiftUI" title="SwiftUI" width="26" src="assets/swiftui.png" />&nbsp;&nbsp;&nbsp;<img alt="Xcode" title="Xcode" width="26" src="https://raw.githubusercontent.com/github/explore/main/topics/xcode/xcode.png" />&nbsp;&nbsp;&nbsp;<img alt="Zsh" title="Zsh" width="26" src="https://cdn.simpleicons.org/zsh/F15A24" />&nbsp;&nbsp;&nbsp;<img alt="Git" title="Git" width="26" src="https://raw.githubusercontent.com/github/explore/main/topics/git/git.png" />&nbsp;&nbsp;&nbsp;<img alt="fastlane" title="fastlane" width="26" src="https://cdn.simpleicons.org/fastlane" />&nbsp;&nbsp;&nbsp;<img alt="Homebrew" title="Homebrew" width="26" src="https://cdn.simpleicons.org/homebrew" />&nbsp;&nbsp;&nbsp;<img alt="GitHub Actions" title="GitHub Actions" width="26" src="https://cdn.simpleicons.org/githubactions" />&nbsp;&nbsp;&nbsp;<img alt="GitLab" title="GitLab" width="26" src="https://cdn.simpleicons.org/gitlab" />&nbsp;&nbsp;&nbsp;<img alt="Visual Studio Code" title="Visual Studio Code" width="26" src="https://raw.githubusercontent.com/github/explore/main/topics/visual-studio-code/visual-studio-code.png" /></p>
+<p>
+<img alt="Swift" title="Swift" width="26" src="https://raw.githubusercontent.com/github/explore/main/topics/swift/swift.png" />&nbsp;&nbsp;
+<img alt="SwiftUI" title="SwiftUI" width="26" src="assets/swiftui.png" />&nbsp;&nbsp;
+<img alt="Xcode" title="Xcode" width="26" src="https://raw.githubusercontent.com/github/explore/main/topics/xcode/xcode.png" />&nbsp;&nbsp;
+<img alt="Zsh" title="Zsh" width="26" src="https://cdn.simpleicons.org/zsh/F15A24" />&nbsp;&nbsp;
+<img alt="Git" title="Git" width="26" src="https://raw.githubusercontent.com/github/explore/main/topics/git/git.png" />&nbsp;&nbsp;
+<img alt="fastlane" title="fastlane" width="26" src="https://cdn.simpleicons.org/fastlane" />&nbsp;&nbsp;
+<img alt="Homebrew" title="Homebrew" width="26" src="https://cdn.simpleicons.org/homebrew" />&nbsp;&nbsp;
+<img alt="GitHub Actions" title="GitHub Actions" width="26" src="https://cdn.simpleicons.org/githubactions" />&nbsp;&nbsp;
+<img alt="GitLab" title="GitLab" width="26" src="https://cdn.simpleicons.org/gitlab" />&nbsp;&nbsp;
+<img alt="Visual Studio Code" title="Visual Studio Code" width="26" src="https://raw.githubusercontent.com/github/explore/main/topics/visual-studio-code/visual-studio-code.png" />
+</p>
 
 ## GitHub Stats
 
