@@ -12,7 +12,7 @@ I'm Stefan, an iOS developer who loves building tools that save other developers
 
 **iOS developer since 2009 • iOS / macOS enthusiast • Passionate mountain biker**
 
-- 🔭 I'm the first mobile developer at [ioki](https://ioki.com) – the best company I've worked for so far. We develop, run and maintain a very powerful [demand-responsive transport (DRT)](https://en.wikipedia.org/wiki/Demand-responsive_transport) platform.
+- 🔭 I'm the first mobile developer at [ioki](https://ioki.com). We develop, run and maintain a very powerful [demand-responsive transport (DRT)](https://en.wikipedia.org/wiki/Demand-responsive_transport) platform.
 - 🌱 I'm always learning: SwiftUI, the niceties of the latest iOS and Xcode, and shell scripting – it was here before the dinosaurs 🦖 and will still be here when aliens make friends with humans 🔮.
 - 👯 I'm looking to collaborate on all kinds of open-source software.
 - 🤔 I'm looking for help with my own [projects](https://www.stherold.com/documentation/me/projects).
